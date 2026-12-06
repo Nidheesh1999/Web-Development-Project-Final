@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Orders | Keralam Courtyard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="site-nav">
+
+            <a class="brand" href="index.html">
+                <span class="brand-name">Keralam Courtyard</span>
+                <span class="brand-tagline">A TASTE OF KERALA</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false">
+                Menu
+            </button>
+
+            <div class="nav-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="menu.html">Menu</a>
+                <a href="reservations.html">Reservations</a>
+                <a class="active" href="orders.html">Online Orders</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero inner-hero">
+
+            <img src="images/appam-curry.png"
+                alt="Appam served with curry">
+
+            <div class="hero-shade"></div>
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">ORDERING PREVIEW</p>
+
+                <h1>Kerala favourites, for your table.</h1>
+
+                <p>
+                    Choose your favourites and prepare
+                    an order enquiry.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ORDER SECTION -->
+        <section class="order-layout section-wrap">
+
+
+            <!-- FOOD SELECTION -->
+            <div class="order-menu">
+
+                <p class="eyebrow">EXPLORE THE SELECTION</p>
+
+                <h2>Choose Your Items</h2>
+
+                <p class="form-note">
+                    Prices are not displayed because
+                    owner-approved prices have not
+                    been provided.
+                </p>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Kerala Sadya</h3>
+                        <p>Traditional banana-leaf meal</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Avial</h3>
+                        <p>Mixed vegetables with coconut</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Kerala Chicken Roast</h3>
+                        <p>Chicken with Kerala spices</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Egg Roast</h3>
+                        <p>Eggs in onion masala</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Fish Pollichathu</h3>
+                        <p>Fish with spiced masala</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Appam</h3>
+                        <p>Soft, lacy rice pancakes</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Kerala Parotta</h3>
+                        <p>Layered flatbread</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div class="order-item">
+
+                    <div>
+                        <h3>Palada Payasam</h3>
+                        <p>Traditional dessert</p>
+                    </div>
+
+                    <label>
+                        Qty
+                        <input
+                            class="quantity"
+                            type="number"
+                            min="0"
+                            value="0"
+                            data-price="0"
+                        >
+                    </label>
+
+                </div>
+
+
+                <!-- ORDER SUMMARY -->
+                <div class="order-total">
+
+                    <span>Selected items</span>
+
+                    <strong id="order-count">0</strong>
+
+                </div>
+
+
+                <div class="order-total">
+
+                    <span>Estimated total</span>
+
+                    <strong id="order-total">Price pending</strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- CUSTOMER DETAILS -->
+            <form class="site-form order-form"
+                action="#"
+                method="get">
+
+                <p class="eyebrow">ORDER ENQUIRY</p>
+
+                <h2>Your Details</h2>
+
+
+                <div class="form-field">
+
+                    <label for="order-name">
+                        Your Name
+                    </label>
+
+                    <input
+                        id="order-name"
+                        name="name"
+                        type="text"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label for="order-phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        id="order-phone"
+                        name="phone"
+                        type="text"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label for="order-address">
+                        Delivery Address
+                    </label>
+
+                    <input
+                        id="order-address"
+                        name="address"
+                        type="text"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label for="order-instructions">
+                        Order Instructions
+                    </label>
+
+                    <input
+                        id="order-instructions"
+                        name="instructions"
+                        type="text"
+                    >
+
+                </div>
+
+
+                <button class="button button-dark" type="submit">
+                    Prepare Order Enquiry
+                </button>
+
+
+                <p class="form-note">
+                    This preview does not transmit orders,
+                    confirm delivery or accept payment.
+                </p>
+
+            </form>
+
+        </section>
+
+
+        <!-- ORDER DISCLAIMER -->
+        <section class="notice">
+
+            <h3>Online Order Notice</h3>
+
+            <p>
+                Items, prices, delivery areas, availability
+                and payment arrangements must be confirmed
+                by the restaurant before online ordering
+                can go live.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <a class="footer-brand" href="index.html">
+            Keralam Courtyard
+        </a>
+
+        <p>A taste of Kerala in Bengaluru.</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="orders.html">Online Orders</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Keralam Courtyard. Website preview.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

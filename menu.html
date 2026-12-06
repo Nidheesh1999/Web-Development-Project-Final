@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Keralam Courtyard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="site-nav">
+
+            <a class="brand" href="index.html">
+                <span class="brand-name">Keralam Courtyard</span>
+                <span class="brand-tagline">A TASTE OF KERALA</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false">
+                Menu
+            </button>
+
+            <div class="nav-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a class="active" href="menu.html">Menu</a>
+                <a href="reservations.html">Reservations</a>
+                <a href="orders.html">Online Orders</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- MENU HERO -->
+        <section class="hero inner-hero">
+
+            <img src="images/ingredients.png"
+                alt="Kerala spices and ingredients">
+
+            <div class="hero-shade"></div>
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">FROM OUR KITCHEN</p>
+
+                <h1>Flavours worth gathering for.</h1>
+
+                <p>
+                    Explore a selection inspired by
+                    the kitchens of Kerala.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU INTRODUCTION -->
+        <section class="menu-intro section-wrap">
+
+            <p class="eyebrow">THE MENU</p>
+
+            <h2>Find something to savour.</h2>
+
+            <p>
+                Explore a selection of dishes inspired by
+                Kerala's rich culinary traditions.
+            </p>
+
+
+            <!-- CATEGORY FILTERS -->
+            <div class="filter-buttons">
+
+                <button class="filter-button active"
+                    type="button"
+                    data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-button"
+                    type="button"
+                    data-filter="vegetarian">
+                    Vegetarian
+                </button>
+
+                <button class="filter-button"
+                    type="button"
+                    data-filter="chicken-egg">
+                    Chicken & Egg
+                </button>
+
+                <button class="filter-button"
+                    type="button"
+                    data-filter="seafood">
+                    Seafood
+                </button>
+
+                <button class="filter-button"
+                    type="button"
+                    data-filter="breads">
+                    Breads & Breakfast
+                </button>
+
+                <button class="filter-button"
+                    type="button"
+                    data-filter="desserts">
+                    Desserts & Drinks
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIGNATURE DISHES -->
+        <section class="menu-feature section-wrap">
+
+            <article class="menu-feature-card">
+
+                <img src="images/hero-sadya.png"
+                    alt="Traditional Kerala sadya">
+
+                <div>
+
+                    <p class="eyebrow">A CLASSIC</p>
+
+                    <h2>Kerala Sadya</h2>
+
+                    <p>
+                        A traditional Kerala feast
+                        served on a banana leaf.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="menu-feature-card">
+
+                <img src="images/appam-curry.png"
+                    alt="Appam served with curry">
+
+                <div>
+
+                    <p class="eyebrow">A FAVOURITE</p>
+
+                    <h2>Appam & Curry</h2>
+
+                    <p>
+                        Soft appam paired with
+                        a comforting curry.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- MENU CATEGORIES -->
+        <section class="menu-categories section-wrap">
+
+
+            <!-- VEGETARIAN -->
+            <div class="menu-category"
+                data-category="vegetarian">
+
+                <h2>Vegetarian Favourites</h2>
+
+                <div class="menu-list">
+
+                    <article class="menu-item">
+                        <h3>Avial</h3>
+                        <p>
+                            Mixed vegetables in a coconut
+                            and yoghurt preparation.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Olan</h3>
+                        <p>
+                            A gentle preparation with
+                            ash gourd and coconut milk.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Thoran</h3>
+                        <p>
+                            Seasonal vegetables with
+                            coconut and spices.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Kadala Curry</h3>
+                        <p>
+                            Black chickpeas simmered
+                            in a Kerala-style masala.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHICKEN AND EGG -->
+            <div class="menu-category"
+                data-category="chicken-egg">
+
+                <h2>Chicken & Egg</h2>
+
+                <div class="menu-list">
+
+                    <article class="menu-item">
+                        <h3>Kerala Chicken Roast</h3>
+                        <p>
+                            Chicken cooked with
+                            a fragrant blend of Kerala spices.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Malabar Chicken Curry</h3>
+                        <p>
+                            A coconut-rich curry
+                            inspired by Malabar flavours.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Egg Roast</h3>
+                        <p>
+                            Eggs with a slow-cooked
+                            onion and spice masala.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEAFOOD -->
+            <div class="menu-category"
+                data-category="seafood">
+
+                <h2>Seafood Specialities</h2>
+
+                <div class="menu-list">
+
+                    <article class="menu-item">
+                        <h3>Fish Pollichathu</h3>
+                        <p>
+                            Fish prepared with a spiced masala,
+                            traditionally wrapped in a leaf.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Kerala Fish Curry</h3>
+                        <p>
+                            A tangy, spiced curry inspired
+                            by Kerala's coastal cooking.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- BREADS AND BREAKFAST -->
+            <div class="menu-category"
+                data-category="breads">
+
+                <h2>Breads & Breakfast</h2>
+
+                <div class="menu-list">
+
+                    <article class="menu-item">
+                        <h3>Appam</h3>
+                        <p>
+                            Soft-centred, lacy
+                            fermented rice pancakes.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Kerala Parotta</h3>
+                        <p>
+                            Layered, flaky flatbread.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Puttu</h3>
+                        <p>
+                            Steamed rice flour
+                            and coconut preparation.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- DESSERTS AND DRINKS -->
+            <div class="menu-category"
+                data-category="desserts">
+
+                <h2>Desserts & Drinks</h2>
+
+                <div class="menu-list">
+
+                    <article class="menu-item">
+                        <h3>Palada Payasam</h3>
+                        <p>
+                            A traditional milk-based
+                            dessert with rice ada.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Pazham Pori</h3>
+                        <p>
+                            Banana fritters, a familiar
+                            Kerala tea-time favourite.
+                        </p>
+                    </article>
+
+                    <article class="menu-item">
+                        <h3>Filter Coffee</h3>
+                        <p>
+                            South Indian filter coffee.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMAGE GALLERY SLIDER -->
+        <section class="gallery-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">A VISUAL TASTE</p>
+
+                <h2>From Kerala's Table</h2>
+
+            </div>
+
+
+            <div class="gallery-slider">
+
+                <button class="slider-button previous"
+                    type="button"
+                    aria-label="Previous image">
+                    &#8249;
+                </button>
+
+                <img class="slider-image"
+                    src="images/chicken-roast.png"
+                    alt="Kerala chicken roast">
+
+                <button class="slider-button next"
+                    type="button"
+                    aria-label="Next image">
+                    &#8250;
+                </button>
+
+            </div>
+
+
+            <p class="slider-caption">
+                Kerala chicken roast
+            </p>
+
+        </section>
+
+
+        <!-- MENU DISCLAIMER -->
+        <section class="notice">
+
+            <h3>Menu Preview Notice</h3>
+
+            <p>
+                Menu items and descriptions are illustrative
+                and subject to owner confirmation. No prices
+                are displayed because verified prices have
+                not yet been supplied. Images are AI-generated
+                visual representations for this website preview.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <a class="footer-brand" href="index.html">
+            Keralam Courtyard
+        </a>
+
+        <p>A taste of Kerala in Bengaluru.</p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="orders.html">Online Orders</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Keralam Courtyard. Website preview.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
